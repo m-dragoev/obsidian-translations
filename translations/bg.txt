@@ -2004,11 +2004,11 @@ translation=Изтрий бележката под линия и препрат�
 
 [editor.menu.reset-size]
 original=Reset size
-translation=
+translation=Нулиране на размера
 
 [editor.menu.delete-image]
 original=Delete image
-translation=
+translation=Изтриване на изображението
 
 [editor.heading-suggestion.label-no-heading]
 original=No heading
@@ -3996,7 +3996,7 @@ translation=Отказ
 
 [dialogue.button-skip]
 original=Skip
-translation=
+translation=Пропускане
 
 [dialogue.button-download]
 original=Download
